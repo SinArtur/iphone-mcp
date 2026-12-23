@@ -1,0 +1,25 @@
+# Local access token, device state and backups
+.session
+.session.*
+layouts/
+*.plist
+*.mobileprovision
+*.p12
+*.pem
+.env
+.env.*
+*.lnk
+*.log
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local tools
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
